@@ -13,7 +13,7 @@ This portfolio demonstrates my technical and analytical development through appl
 
 **Tableau Public:** [View My Tableau Portfolio](https://public.tableau.com/app/profile/matteo.berenger)
 
-**LinkedIn:** [Connect with Me on LinkedIn](INSERT_LINKEDIN_URL)
+**LinkedIn:** [Connect with Me on LinkedIn](https://www.linkedin.com/in/matteoberenger/)
 
 ---
 
@@ -138,7 +138,7 @@ Developed an executive-facing work sample recommending the early replacement of 
 
 **Design Approach:** Applied IMDb brand standards, consistent typography, brand-specific colors, interactive navigation, and decision-oriented storytelling to create a professional analytical dashboard.
 
-[View Interactive Tableau Dashboard](INSERT_COMPLETE_IMDB_TABLEAU_URL)
+[View Interactive Tableau Dashboard](https://public.tableau.com/app/profile/matteo.berenger/viz/DataPlusMovies2000-2023_17954632084950/DataMoviesIMDBDashboard)
 
 ---
 
@@ -159,7 +159,7 @@ My professional development combines technical training with practical business 
 - [Introduction to Power BI](https://public.tableau.com/shared/W7XP3Z8DT?:display_count=n&:origin=viz_share_link)
 - [Introduction to DAX in Power BI](https://public.tableau.com/views/PowerBITraining_17901918243800/PowerBIStory?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
 - [Data Visualization in Power BI](https://public.tableau.com/views/PowerBITraining_17901918243800/PowerBIStory?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
-- [View Power BI Certificates](./power-bi/)
+- [View Power BI Certificates](./powerbi/)
 
 #### Practical Application
 
